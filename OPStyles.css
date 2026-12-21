@@ -381,3 +381,5 @@ main {
 a{
     color: white;
 }
+/* No underline on social icons */
+.social-links a { text-decoration: none; }
